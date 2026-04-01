@@ -1,0 +1,8 @@
+| File                                                                                  | Content                                                                                                                        |
+|---------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------|
+| [technical-writing-foundations.md](./technical-writing-foundations.md)                | Core principles (clarity, precision, economy, flow), how to practice, common mistakes, daily routine                           |
+| [how-to-write-abstract.md](./how-to-write-abstract.md)                                | IMRaD structure, structured vs. unstructured formats, process tips, common mistakes, checklist                                 |
+| [how-to-write-introduction.md](./how-to-write-introduction.md)                        | The funnel model, 7-part structure, common mistakes, practice exercise, checklist                                              |
+| [how-to-write-conclusion.md](./how-to-write-conclusion.md)                            | 7-part structure (aim → findings → interpretation → limitations → implications → future work → closing), common mistakes, checklist |
+
+Each tutorial includes a practice exercise so you can immediately apply what you read to your own writing trials.
