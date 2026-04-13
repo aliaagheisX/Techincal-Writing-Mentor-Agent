@@ -1,0 +1,4 @@
+- great potential
+- However == Yet == Even so == But == Although
+- "struggle with", "face challenges in", or "have difficulty..."
+- these for plural --- not this
